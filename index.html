@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="theme-color" content="#1A0608" />
+<title>Mokka Lounge — кальян-бар, Ногинск</title>
+<meta name="description" content="Mokka Lounge — премиальный кальян-бар в Ногинске. Авторские кальяны, кухня, открыто до 04:00. Рогожская, 83." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="icon" href="photo_5445262922482841405_c.jpg" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Background grain filter (shared) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="grain">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+    <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.35 0"/>
+  </filter>
+</svg>
+
+<header class="nav" id="nav">
+  <a class="nav__brand" href="#top" aria-label="Mokka Lounge">
+    <span class="nav__mark" aria-hidden="true">M</span>
+    <span class="nav__word">Mokka<i>·</i>Lounge</span>
+  </a>
+  <nav class="nav__links" aria-label="Основные разделы">
+    <a href="#about">Место</a>
+    <a href="#menu">Меню</a>
+    <a href="#gallery">Атмосфера</a>
+    <a href="#visit">Контакты</a>
+  </nav>
+  <a class="nav__cta" href="tel:+79250110404">
+    <span class="nav__cta-label">Бронь</span>
+    <span class="nav__cta-num">+7&nbsp;925&nbsp;011-04-04</span>
+  </a>
+</header>
+
+<main id="top">
+
+<!-- ───────── HERO ───────── -->
+<section class="hero">
+  <div class="hero__media" aria-hidden="true">
+    <img src="XXXL.webp" alt="" />
+    <div class="hero__veil"></div>
+    <div class="hero__grain"></div>
+  </div>
+
+  <div class="hero__inner">
+    <div class="hero__eyebrow">
+      <span class="rule"></span>
+      <span>Est.&nbsp;Ногинск · Рогожская 83</span>
+    </div>
+
+    <h1 class="hero__title">
+      <span class="hero__title-line">Mokka</span>
+      <span class="hero__title-line hero__title-line--ital"><i>Lounge</i></span>
+    </h1>
+
+    <p class="hero__sub">
+      Кальянный лаунж нового поколения — где вечер начинается с дыма,
+      продолжается ужином и не торопится заканчиваться.
+    </p>
+
+    <div class="hero__meta">
+      <div><span>Часы</span><b>17:00 — 04:00</b></div>
+      <div><span>Адрес</span><b>Рогожская, 83</b></div>
+      <div><span>Бронь</span><b>+7 925 011-04-04</b></div>
+    </div>
+
+    <div class="hero__cta">
+      <a class="btn btn--solid" href="tel:+79250110404">Забронировать стол</a>
+      <a class="btn btn--ghost" href="#menu">Смотреть меню<span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+
+  <div class="hero__edge" aria-hidden="true">
+    <span>scroll</span><span class="hero__edge-line"></span>
+  </div>
+</section>
+
+<!-- ───────── ABOUT ───────── -->
+<section class="about" id="about">
+  <div class="section__head">
+    <span class="section__num">01</span>
+    <span class="section__tag">— место</span>
+  </div>
+
+  <div class="about__grid">
+    <h2 class="about__h">
+      Тёплый свет, бордо&nbsp;и&nbsp;кожа.
+      <i>Камерный лаунж на&nbsp;Рогожской.</i>
+    </h2>
+
+    <div class="about__body">
+      <p class="dropcap">
+        <span class="dc">М</span>okka Lounge — не очередное модное место, а маленький
+        ритуал на вечер. Глубокий бордовый интерьер, мягкие кожаные диваны
+        коньячного оттенка, мрамор столов и хрустальный свет под потолком.
+        Здесь приходят расслабиться после рабочего дня и засиживаются до закрытия.
+      </p>
+      <p>
+        Команда любит то, что делает: кальянные мастера готовят с душой,
+        бармен помогает подобрать крепость и парфюмерные табаки, шеф —
+        ставит классику с авторскими акцентами. Тихая музыка, чтобы было
+        слышно собеседника. Чисто, не суетно, по-домашнему вежливо.
+      </p>
+
+      <ul class="about__pills" role="list">
+        <li>Авторские кальяны</li>
+        <li>Кухня full-day</li>
+        <li>Настольные игры</li>
+        <li>Алко-чай</li>
+        <li>Винная карта</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── PILLARS ───────── -->
+<section class="pillars">
+  <article class="pillar">
+    <div class="pillar__num">I</div>
+    <h3>Кальян</h3>
+    <p>
+      Парфюмерные и&nbsp;классические табаки. Тянет ровно и&nbsp;долго —
+      воду в&nbsp;кувшине меняют вовремя, без напоминаний.
+    </p>
+    <span class="pillar__cap">Авторские миксы&nbsp;· крепость на&nbsp;ваш вкус</span>
+  </article>
+
+  <article class="pillar">
+    <div class="pillar__num">II</div>
+    <h3>Кухня</h3>
+    <p>
+      Паста, стейки, морепродукты, авторские чизкейки.
+      Эстетичная подача, всё&nbsp;готовится с&nbsp;нуля до&nbsp;04:00.
+    </p>
+    <span class="pillar__cap">Шеф-меню&nbsp;· десерты собственного производства</span>
+  </article>
+
+  <article class="pillar">
+    <div class="pillar__num">III</div>
+    <h3>Атмосфера</h3>
+    <p>
+      Тёплый свет, мягкие диваны, ненавязчивая музыка. Достаточно тихо
+      для&nbsp;разговора, достаточно стильно для&nbsp;вечера и&nbsp;контента.
+    </p>
+    <span class="pillar__cap">Для пары, компании, тихой работы</span>
+  </article>
+</section>
+
+<!-- ───────── MENU ───────── -->
+<section class="menu" id="menu">
+  <div class="section__head section__head--light">
+    <span class="section__num">02</span>
+    <span class="section__tag">— карта</span>
+  </div>
+
+  <header class="menu__head">
+    <h2>
+      Карта <i>сегодняшнего</i> вечера
+    </h2>
+    <p>
+      Подача — как в&nbsp;ресторане, цены — местные. Ниже&nbsp;— то, что заказывают чаще всего.
+      Полная карта&nbsp;— в&nbsp;баре.
+    </p>
+  </header>
+
+  <div class="menu__grid">
+
+    <div class="menu__col">
+      <h4 class="menu__cat">Паста</h4>
+      <ul class="menu__list">
+        <li>
+          <div><b>Карбонара</b><em>Фетучини, бекон, чеснок, сливки, пармезан</em></div>
+          <span class="dots"></span><span class="price">690 ₽</span>
+        </li>
+        <li>
+          <div><b>Паста с креветками в&nbsp;томатном</b><em>Креветка, томаты черри, розмарин, пармезан</em></div>
+          <span class="dots"></span><span class="price">930 ₽</span>
+        </li>
+        <li>
+          <div><b>Курица&nbsp;& грибы</b><em>Фетучини, шампиньоны, сливочный, пармезан</em></div>
+          <span class="dots"></span><span class="price">850 ₽</span>
+        </li>
+        <li>
+          <div><b>Соба с&nbsp;креветками</b><em>Гречневая лапша, овощи, кунжут, терияки</em></div>
+          <span class="dots"></span><span class="price">850 ₽</span>
+        </li>
+      </ul>
+
+      <h4 class="menu__cat">Салаты</h4>
+      <ul class="menu__list">
+        <li>
+          <div><b>Цезарь с&nbsp;тигровыми креветками</b><em>Романо, сухари, пармезан, соус Цезарь</em></div>
+          <span class="dots"></span><span class="price">860 ₽</span>
+        </li>
+        <li>
+          <div><b>Цезарь с&nbsp;курицей</b><em>Куриное филе, черри, романо, соус</em></div>
+          <span class="dots"></span><span class="price">630 ₽</span>
+        </li>
+        <li>
+          <div><b>Хрустящие баклажаны</b><em>Микс салата, томаты, кинза, фирменный соус</em></div>
+          <span class="dots"></span><span class="price">620 ₽</span>
+        </li>
+        <li>
+          <div><b>Греческий</b><em>Фета, оливки, перец, оливковое масло, орегано</em></div>
+          <span class="dots"></span><span class="price">550 ₽</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="menu__col">
+      <h4 class="menu__cat">Горячее</h4>
+      <ul class="menu__list">
+        <li>
+          <div><b>Жаркое из&nbsp;свинины</b><em>Мини-картофель, цукини, черри, зелень</em></div>
+          <span class="dots"></span><span class="price">750 ₽</span>
+        </li>
+        <li>
+          <div><b>Жаркое из&nbsp;курицы</b><em>Куриное филе, овощи, специи</em></div>
+          <span class="dots"></span><span class="price">650 ₽</span>
+        </li>
+        <li>
+          <div><b>Креветки темпура</b><em>Кляр темпура, соус темпура</em></div>
+          <span class="dots"></span><span class="price">550 ₽</span>
+        </li>
+        <li>
+          <div><b>Куриные стрипсы</b><em>Хрустящие, золотистая корочка</em></div>
+          <span class="dots"></span><span class="price">550 ₽</span>
+        </li>
+        <li>
+          <div><b>Ассорти жареных сыров</b><em>Моцарелла, сулугуни, камамбер, вишнёвый соус</em></div>
+          <span class="dots"></span><span class="price">680 ₽</span>
+        </li>
+        <li>
+          <div><b>Грибной крем-суп</b><em>Шампиньоны, белый гриб, сливки</em></div>
+          <span class="dots"></span><span class="price">550 ₽</span>
+        </li>
+      </ul>
+
+      <h4 class="menu__cat">Сэндвичи</h4>
+      <ul class="menu__list">
+        <li>
+          <div><b>Бекон, яйцо&nbsp;и&nbsp;фри</b><em>Harrys, чеддер, фирменный соус</em></div>
+          <span class="dots"></span><span class="price">790 ₽</span>
+        </li>
+        <li>
+          <div><b>Курица&nbsp;и&nbsp;фри</b><em>Куриное филе, романо, томат, цезарь</em></div>
+          <span class="dots"></span><span class="price">750 ₽</span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="menu__col">
+      <h4 class="menu__cat">Десерты</h4>
+      <ul class="menu__list">
+        <li>
+          <div><b>Чизкейк Дубайский</b><em>Фисташковое пралине, хрустящая крошка, шоколад</em></div>
+          <span class="dots"></span><span class="price">700 ₽</span>
+        </li>
+        <li>
+          <div><b>Тирамису Маскарпоне</b><em>Савоярди, кофе, какао</em></div>
+          <span class="dots"></span><span class="price">770 ₽</span>
+        </li>
+        <li>
+          <div><b>Чизкейк малиновый</b><em>Творожный сыр, свежая малина в&nbsp;желе</em></div>
+          <span class="dots"></span><span class="price">590 ₽</span>
+        </li>
+        <li>
+          <div><b>Манго-Маракуйя</b><em>Суфле манго, сливки, кокос</em></div>
+          <span class="dots"></span><span class="price">590 ₽</span>
+        </li>
+        <li>
+          <div><b>Рикотта-Груша</b><em>Мусс рикотта, груша, воздушный бисквит</em></div>
+          <span class="dots"></span><span class="price">620 ₽</span>
+        </li>
+        <li>
+          <div><b>Медовик</b><em>Классический, тонкие коржи</em></div>
+          <span class="dots"></span><span class="price">580 ₽</span>
+        </li>
+      </ul>
+
+      <h4 class="menu__cat">Напитки</h4>
+      <ul class="menu__list">
+        <li>
+          <div><b>Cola Chillout</b><em>330 мл</em></div>
+          <span class="dots"></span><span class="price">260 ₽</span>
+        </li>
+        <li>
+          <div><b>Эвервесс лимон-лайм</b><em>250 мл</em></div>
+          <span class="dots"></span><span class="price">260 ₽</span>
+        </li>
+        <li>
+          <div><b>Эвервесс апельсин</b><em>250 мл</em></div>
+          <span class="dots"></span><span class="price">260 ₽</span>
+        </li>
+        <li>
+          <div><b>Вода (б/г, с/г)</b><em>330 мл</em></div>
+          <span class="dots"></span><span class="price">220 ₽</span>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+  <p class="menu__foot">
+    Хлеб, соусы и&nbsp;дополнительные позиции — в&nbsp;полной карте заведения.
+    Подача по&nbsp;будням и&nbsp;выходным до&nbsp;04:00.
+  </p>
+</section>
+
+<!-- ───────── GALLERY ───────── -->
+<section class="gallery" id="gallery">
+  <div class="section__head">
+    <span class="section__num">03</span>
+    <span class="section__tag">— атмосфера</span>
+  </div>
+
+  <h2 class="gallery__h">
+    Кадры из&nbsp;вечера
+  </h2>
+
+  <div class="gallery__grid">
+    <figure class="gf gf--tall">
+      <img src="XXXL.webp" alt="Интерьер зала Mokka Lounge: кожаные диваны, мраморные столы, хрустальные люстры" loading="lazy" />
+      <figcaption><span>01</span>Зал · вид от&nbsp;входа</figcaption>
+    </figure>
+    <figure class="gf gf--wide">
+      <img src="XXXL (3).webp" alt="Стейк с картофелем и красным перцем на дубовой доске" loading="lazy" />
+      <figcaption><span>02</span>Стейк&nbsp;· шеф-подача</figcaption>
+    </figure>
+    <figure class="gf">
+      <img src="XXXL (1).webp" alt="Паста и кальян на мраморном столе" loading="lazy" />
+      <figcaption><span>03</span>Паста&nbsp;· вечер</figcaption>
+    </figure>
+    <figure class="gf">
+      <img src="XXXL (2).webp" alt="Классический чизкейк на сером блюде на бордовом шёлке" loading="lazy" />
+      <figcaption><span>04</span>Чизкейк&nbsp;· десерт</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ───────── PRESS / QUOTE ───────── -->
+<section class="press">
+  <div class="press__inner">
+    <div class="press__mark" aria-hidden="true">“</div>
+    <blockquote class="press__quote">
+      Искренне считаю, что это лучший лаунж в&nbsp;Ногинске.
+      Приятная атмосфера, вежливый персонал и&nbsp;вкусные кальяны.
+      Обязательно попробуйте малиновый чизкейк&nbsp;— он&nbsp;вау.
+    </blockquote>
+    <div class="press__by">
+      <span class="press__name">Эльмира&nbsp;С.</span>
+      <span class="press__rule"></span>
+      <span class="press__src">Отзыв Яндекс·Карты</span>
+    </div>
+
+    <div class="press__stats">
+      <div><b>4.9</b><span>рейтинг гостей</span></div>
+      <div><b>до&nbsp;04:00</b><span>ежедневно</span></div>
+      <div><b>11&nbsp;лет</b><span>в&nbsp;Ногинске</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── VISIT ───────── -->
+<section class="visit" id="visit">
+  <div class="section__head section__head--light">
+    <span class="section__num">04</span>
+    <span class="section__tag">— как найти</span>
+  </div>
+
+  <div class="visit__grid">
+    <div class="visit__col">
+      <h2 class="visit__h">
+        Заходите.<br/>
+        <i>Будем ждать с&nbsp;тёплым чайником.</i>
+      </h2>
+
+      <dl class="visit__dl">
+        <div>
+          <dt>Адрес</dt>
+          <dd>Московская обл., Ногинск,<br/>Рогожская улица, 83</dd>
+        </div>
+        <div>
+          <dt>Часы</dt>
+          <dd>Каждый день · 17:00 — 04:00</dd>
+        </div>
+        <div>
+          <dt>Телефон</dt>
+          <dd><a href="tel:+79250110404">+7 925 011-04-04</a></dd>
+        </div>
+        <div>
+          <dt>Бронь</dt>
+          <dd>За&nbsp;день&nbsp;— стол к&nbsp;окну,<br/>в&nbsp;день&nbsp;— по&nbsp;наличию</dd>
+        </div>
+      </dl>
+
+      <div class="visit__cta">
+        <a class="btn btn--solid" href="tel:+79250110404">Позвонить</a>
+        <a class="btn btn--ghost" href="https://yandex.ru/maps/?text=Ногинск+Рогожская+83+Mokka+Lounge" target="_blank" rel="noopener">Маршрут<span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+
+    <aside class="visit__card">
+      <div class="visit__mark">
+        <img src="photo_5445262922482841405_c.jpg" alt="Mokka Lounge" />
+      </div>
+      <div class="visit__nb">
+        <h4>Тихая просьба</h4>
+        <p>
+          С&nbsp;уважением к&nbsp;другим гостям&nbsp;— приглушайте телефоны,
+          не&nbsp;занимайте свободные столы вещами и&nbsp;предупреждайте об&nbsp;опоздании.
+          Спасибо.
+        </p>
+      </div>
+    </aside>
+  </div>
+</section>
+
+</main>
+
+<!-- ───────── FOOTER ───────── -->
+<footer class="foot">
+  <div class="foot__row">
+    <div class="foot__brand">
+      <span class="foot__mark">M</span>
+      <span>Mokka <i>Lounge</i></span>
+    </div>
+    <p class="foot__tagline">Кальян-бар · Ногинск · с&nbsp;любовью к&nbsp;вечеру</p>
+  </div>
+  <div class="foot__row foot__row--bottom">
+    <span>© Mokka Lounge, 2014—2026</span>
+    <span class="foot__sep">·</span>
+    <span>Рогожская 83</span>
+    <span class="foot__sep">·</span>
+    <a href="tel:+79250110404">+7 925 011-04-04</a>
+  </div>
+</footer>
+
+<script>
+  // Subtle nav state on scroll
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('is-scrolled', window.scrollY > 24);
+  document.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  // Smooth anchor scrolling
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const id = a.getAttribute('href');
+      if (id.length < 2) return;
+      const t = document.querySelector(id);
+      if (!t) return;
+      e.preventDefault();
+      t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+</script>
+
+</body>
+</html>
